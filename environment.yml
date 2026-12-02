@@ -1,0 +1,21 @@
+name: libero-lab
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  # wandb==0.13.1 imports pkg_resources, removed by newer setuptools releases.
+  - setuptools<81
+  - pytorch=2.1.*
+  - torchvision=0.16.*
+  - pytorch-cuda=12.1
+  - ffmpeg
+  - git
+  # robomimic -> egl_probe is built from source and invokes cmake during pip install.
+  # Keeping it in Conda avoids requiring sudo or a system-wide CMake installation.
+  - cmake
+  - pip:
+      - -r requirements.txt

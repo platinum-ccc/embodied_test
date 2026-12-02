@@ -1,0 +1,8 @@
+name: libero_spatial
+source: official_libero
+path: data/libero/libero_spatial
+format: hdf5
+num_tasks: 10
+download_date: null
+revision: null
+preprocess_version: v1

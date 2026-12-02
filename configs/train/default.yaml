@@ -1,0 +1,20 @@
+batch_size: 32
+learning_rate: 0.0001
+# First meaningful baseline: 5 updates, which reaches the upstream eval interval.
+# Increase to 50 only after this run and its checkpoint semantics are verified.
+epochs: 5
+seed: 0
+device: cuda:0
+gpu_id: 0
+# LIBERO forces multiprocessing spawn; h5py-backed datasets cannot be pickled.
+# Keep zero for the initial single-GPU baseline. Revisit only after a safe dataset adapter.
+num_workers: 0
+save_every: 1
+# Forwarded to the official LIBERO trainer. It evaluates at epoch 0 and then
+# every `eval_every` updates, so epochs must be >= this value for a trained
+# official-best checkpoint to be possible.
+eval_every: 5
+# Internal upstream checkpoint selection uses this many rollouts. Keep this
+# conservative until the server has demonstrated that its EGL capacity permits it.
+official_eval_episodes: 5
+evaluate_during_training: false

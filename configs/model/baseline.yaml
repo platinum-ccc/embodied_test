@@ -1,0 +1,4 @@
+name: bc_rnn_policy
+family: official_libero_baseline
+algorithm: base
+description: "LIBERO official recurrent behavior-cloning baseline"

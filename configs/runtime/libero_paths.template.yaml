@@ -1,0 +1,6 @@
+# Template; install_libero.sh creates absolute paths in .runtime/libero/config.yaml.
+benchmark_root: third_party/LIBERO/libero/libero
+bddl_files: third_party/LIBERO/libero/libero/bddl_files
+init_states: third_party/LIBERO/libero/libero/init_files
+datasets: data/libero
+assets: third_party/LIBERO/libero/libero/assets

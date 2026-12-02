@@ -1,0 +1,9 @@
+name: libero
+backend: mujoco
+render_mode: egl
+mujoco_gl: egl
+egl_device_id: 0
+camera:
+  height: 128
+  width: 128
+  name: agentview_image

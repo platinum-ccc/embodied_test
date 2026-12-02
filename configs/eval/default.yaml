@@ -1,0 +1,11 @@
+# Total rollout count for formal success-rate reporting. The project evaluator
+# runs them in batches rather than requiring one EGL context per episode.
+episodes: 20
+# Start conservatively: one EGL context avoids EGL_BAD_ALLOC on a shared GPU.
+parallel_envs: 1
+task_id: 0
+# train.py's checkpoint_last.pt is the final-update snapshot for task 9.
+load_task: 9
+epoch: null
+max_steps: 600
+save_rollout_video: true

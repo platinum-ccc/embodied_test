@@ -1,0 +1,22 @@
+# All paths are relative to the repository root unless made absolute by the user.
+experiment:
+  name: libero_spatial_baseline
+  benchmark: LIBERO_SPATIAL
+  task_suite: libero_spatial
+  output_root: outputs
+  checkpoint_root: checkpoints
+  log_root: logs
+env: configs/env/libero.yaml
+dataset: configs/dataset/libero_spatial.yaml
+model: configs/model/baseline.yaml
+train: configs/train/default.yaml
+eval: configs/eval/default.yaml
+libero:
+  source_dir: third_party/LIBERO
+  # Pin this after the first successful installation; null means use the cloned HEAD.
+  commit: null
+  # Official LIBERO expects its benchmark datasets under this directory.
+  dataset_root: data/libero
+  # Offline cache generated locally with transformers==4.21.1; see docs/environment_setup.md.
+  bert_cache_dir: assets/hf/bert-base-cased-transformers-4.21.1
+  use_wandb: false

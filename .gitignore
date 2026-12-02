@@ -1,0 +1,25 @@
+# Generated data and experiment artifacts
+data/
+assets/hf/
+checkpoints/
+logs/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.hdf5
+*.mp4
+__pycache__/
+**/__pycache__/
+.env
+*.log
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+.venv/
+wandb/
+third_party/LIBERO/
+.runtime/
+# Locally transferred model archives and server diagnostics
+bert-base-cased-transformers-*.tar.gz
+环境检测结果.txt
